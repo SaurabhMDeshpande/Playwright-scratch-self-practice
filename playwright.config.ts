@@ -17,9 +17,8 @@ export default defineConfig({
   use: {
 
     browserName : 'chromium',
-    headless : true,
-    screenshot : 'on',
-    // screenshot : 'only-on-failure',
+    headless : false,
+    screenshot : 'only-on-failure',
     trace : 'on',//off,on
     
     
